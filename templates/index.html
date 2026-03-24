@@ -1,0 +1,17 @@
+{% extends "page.html" %}
+
+{% block content %}
+<h1>{{Mike}}</h1>
+<h1>{{Jake}}</h1>
+<form action = "/action" method = "post">
+    <label for = "Mike">Bets on Mike Tyson:</label>
+    <br>
+    <input type = "text" name = "Mike">
+    <br>
+    <label for = "Jake">Bets on Jake Paul:</label>
+    <br>
+    <input type = "text" name = "Jake">
+    <br>
+    <button type = "submit">Submit</button>
+</form>
+{% endblock %}
